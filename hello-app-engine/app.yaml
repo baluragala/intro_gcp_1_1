@@ -1,0 +1,4 @@
+# app.yaml
+runtime: python311
+# Specifies the entry point for the application
+entrypoint: gunicorn -b :$PORT main:app
